@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Datine Le Berba</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to bottom, #e0f7fa, #ffffff);
+            color: #333;
+        }
+        header {
+            background-color: #00796b;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 3em;
+        }
+        header p {
+            font-size: 1.2em;
+            margin-top: 10px;
+        }
+        nav {
+            background-color: #004d40;
+            display: flex;
+            justify-content: center;
+        }
+        nav a {
+            color: white;
+            padding: 14px 20px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+        nav a:hover {
+            background-color: #26a69a;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 20px;
+            background-color: rgba(255,255,255,0.95);
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        section {
+            margin-bottom: 40px;
+        }
+        section h2 {
+            color: #00796b;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #00796b;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+        ul li {
+            margin: 10px 0;
+        }
+        .character-card {
+            background-color: #b2dfdb;
+            border-radius: 10px;
+            padding: 15px;
+            margin: 10px 0;
+        }
+        .book-cover {
+            float: right;
+            margin-left: 20px;
+            max-width: 200px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+        footer {
+            background-color: #004d40;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+        @media(max-width: 768px){
+            .book-cover {
+                float: none;
+                display: block;
+                margin: 20px auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Datine Le Berba</h1>
+        <p>Eventyr, mysterier og fantastiske karakterer</p>
+    </header>
+
+    <nav>
+        <a href="#resumé">Resumé</a>
+        <a href="#karakterer">Karakterer</a>
+        <a href="#om-forfatteren">Om Forfatteren</a>
+    </nav>
+
+    <div class="container">
+        <section id="resumé">
+            <h2>Resumé</h2>
+            <img src="book-cover-placeholder.jpg" alt="Bogomslag Datine Le Berba" class="book-cover">
+            <p>"Datine Le Berba" følger hovedpersonen Datine på hendes spændende rejse gennem et magisk univers. Sammen med sin ven Berba møder hun udfordringer, mysterier og lærer om venskab, mod og selvopdagelse. Bogen kombinerer spænding med dybe temaer om personlig vækst og eventyrlyst.</p>
+        </section>
+
+        <section id="karakterer">
+            <h2>Karakterer</h2>
+            <div class="character-card">
+                <strong>Datine</strong> – Modig, nysgerrig og eventyrlysten hovedperson.
+            </div>
+            <div class="character-card">
+                <strong>Berba</strong> – Trofast ven og hjælper, som altid står ved Datines side.
+            </div>
+            <div class="character-card">
+                <strong>Skurken</strong> – En mystisk antagonist, der udfordrer hovedpersonerne og driver handlingen frem.
+            </div>
+        </section>
+
+        <section id="om-forfatteren">
+            <h2>Om Forfatteren</h2>
+            <p>Forfatteren af "Datine Le Berba" har skrevet flere eventyrbøger for både unge og voksne. Hun/han har en passion for at skabe fantasifulde universer med stærke karakterer og livlige fortællinger.</p>
+        </section>
+    </div>
+
+    <footer>
+        <p>© 2025 Datine Le Berba Fan Site</p>
+    </footer>
+</body>
+</html>
